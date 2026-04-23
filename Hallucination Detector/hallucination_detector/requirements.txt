@@ -1,0 +1,17 @@
+torch
+transformers
+sentence-transformers
+spacy
+langchain
+langchain-community
+chromadb
+openai
+wikipedia-api
+gradio
+datasets
+scikit-learn
+pandas
+numpy
+wandb
+python-dotenv
+wikipedia
